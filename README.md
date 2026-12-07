@@ -33,6 +33,7 @@
 - `first_numbers.py` - знакомства с функцией range()
 - `even_numbers.py` — функция `range()`: создание числового списка через `list(range())`, генерация списка чётных чисел с шагом 2
 - `squares.py` — создание списка квадратов чисел от 1 до 10: возведение в квадрат через `**` 
+- `squares2.py` — создание списка квадратов чисел от 1 до 10 через генератор списка (list comprehension)
 
 ## Запуск
 
@@ -55,3 +56,4 @@ python pizza_and_animals.py
 python first_numbers.py
 python even_numbers.py
 python squares.py
+python squares2.py
