@@ -34,6 +34,7 @@
 - `even_numbers.py` — функция `range()`: создание числового списка через `list(range())`, генерация списка чётных чисел с шагом 2
 - `squares.py` — создание списка квадратов чисел от 1 до 10: возведение в квадрат через `**` 
 - `squares2.py` — создание списка квадратов чисел от 1 до 10 через генератор списка (list comprehension)
+- `exercises.py` — упражнения 4.3–4.9: `range()`, списки, `min()`, `max()`, `sum()`, генераторы списков, кубы чисел
 
 ## Запуск
 
@@ -57,3 +58,4 @@ python first_numbers.py
 python even_numbers.py
 python squares.py
 python squares2.py
+python exercises.py
