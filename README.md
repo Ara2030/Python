@@ -35,6 +35,7 @@
 - `squares.py` — создание списка квадратов чисел от 1 до 10: возведение в квадрат через `**` 
 - `squares2.py` — создание списка квадратов чисел от 1 до 10 через генератор списка (list comprehension)
 - `exercises.py` — упражнения 4.3–4.9: `range()`, списки, `min()`, `max()`, `sum()`, генераторы списков, кубы чисел
+- `players.py` — срезы списков: `players[0:3]`, `players[:4]`, `players[2:]`, `players[-3:]`, перебор среза в цикле `for`
 
 ## Запуск
 
@@ -59,3 +60,4 @@ python even_numbers.py
 python squares.py
 python squares2.py
 python exercises.py
+python players.py
